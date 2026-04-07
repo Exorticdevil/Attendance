@@ -33,8 +33,10 @@
     "eslint": "^8",
     "eslint-config-next": "14.0.4"
   },
-  "optionalDependencies": {
-    "fsevents": "*"
+  "peerDependenciesMeta": {
+    "fsevents": {
+      "optional": true
+    }
   },
   "overrides": {
     "fsevents": "2.3.2"
