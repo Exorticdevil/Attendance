@@ -32,13 +32,5 @@
     "tailwindcss": "^3.3.0",
     "eslint": "^8",
     "eslint-config-next": "14.0.4"
-  },
-  "peerDependenciesMeta": {
-    "fsevents": {
-      "optional": true
-    }
-  },
-  "overrides": {
-    "fsevents": "2.3.2"
   }
 }
